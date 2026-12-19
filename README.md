@@ -27,9 +27,11 @@ exactly one owner at a time.
 - **BT Door Dive** is the computer body. It dives deep into your PC.
 - **BT Door Glide** is the smartphone body. It glides across the touchscreen.
 
-Glide is being built now, for Android, and it connects to Dive: speak to your
-phone, and your computer can move. Speak to your computer, and your phone can
-answer. One door, one identity, one permission system — two bodies.
+Glide is being built now, for Android, as a standalone phone agent first.
+In the next version it connects to Dive itself — and Dive connects back:
+**each will command the other with voice commands.** Speak to your phone,
+and your computer moves. Speak to your computer, and your phone acts.
+One door, one identity, one permission system — two bodies.
 
 On screen, the agent is never invisible. **Charbon**, the BT black cat, is
 always present: hearing, thinking, executing, waiting. You see what it sees.

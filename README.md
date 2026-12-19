@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/bt-logo-white-on-black.svg" alt="BT" width="120" />
+<img src="assets/bt-door-glide-icon.svg" alt="BT Door Glide icon" width="148" />
 
 # BT Door Glide
 
